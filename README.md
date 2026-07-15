@@ -1,6 +1,6 @@
 <br />
 <div align="center">
-  <h3 align="center">Student Course Management System</h3>
+  <h3 align="center">Usman Isiaka Ololade Student Course Management System</h3>
 
   <p align="center">
     A console-based Java application for recording, tracking, and managing academic courses.
